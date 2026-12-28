@@ -1,0 +1,9 @@
+.gradle/
+build/
+.kotlin/
+.idea/
+*.apk
+*.keystore
+
+# configuração local (SDK, seu nome e o MAC liberado para o ADB)
+local.properties
