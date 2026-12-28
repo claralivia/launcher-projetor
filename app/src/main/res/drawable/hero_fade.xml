@@ -1,0 +1,8 @@
+<!-- Fades the hero artwork into the background on its left edge -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="0"
+        android:centerColor="#B30E1013"
+        android:endColor="@color/bg_transparent"
+        android:startColor="@color/bg" />
+</shape>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Início</string>
+    <string name="screensaver_name">Início: relógio</string>
+
+    <string name="greeting_morning">Bom dia</string>
+    <string name="greeting_afternoon">Boa tarde</string>
+    <string name="greeting_evening">Boa noite</string>
+    <string name="greeting_with_name">%1$s, %2$s</string>
+
+    <string name="row_favorites">Favoritos</string>
+    <string name="row_apps">Seus apps</string>
+    <string name="row_shortcuts">Entradas e ajustes</string>
+
+    <string name="hint_open">OK para abrir</string>
+    <string name="hint_organize">OK para abrir  ·  segure OK para organizar</string>
+    <string name="hint_add_favorite">OK para abrir  ·  segure OK para adicionar aos favoritos</string>
+    <string name="open_failed">Não foi possível abrir %1$s</string>
+
+    <string name="menu_move_left">Mover para a esquerda</string>
+    <string name="menu_move_right">Mover para a direita</string>
+    <string name="menu_remove_favorite">Remover dos favoritos</string>
+    <string name="menu_add_favorite">Adicionar aos favoritos</string>
+    <string name="menu_app_info">Informações do app</string>
+
+    <string name="shortcut_hdmi">HDMI</string>
+    <string name="shortcut_light">Luz: %1$s</string>
+    <string name="shortcut_bluetooth">Bluetooth</string>
+    <string name="shortcut_wifi">Wi-Fi</string>
+    <string name="shortcut_projection">Imagem e projeção</string>
+    <string name="shortcut_settings">Configurações</string>
+    <string name="shortcut_about">Sobre o projetor</string>
+
+    <string name="light_economy">Econômico</string>
+    <string name="light_economy_hint">quarto escuro · esquenta menos</string>
+    <string name="light_balanced">Equilibrado</string>
+    <string name="light_balanced_hint">uso no dia a dia</string>
+    <string name="light_maximum">Máximo</string>
+    <string name="light_maximum_hint">quarto com luz · esquenta mais</string>
+    <string name="light_changed">Luz: %1$s (%2$s)</string>
+    <string name="light_failed">Não consegui mudar a luz. Se aparecer \"Permitir depuração\", escolha Sempre permitir.</string>
+
+    <string name="about_message">Modelo: %1$s\nAndroid %2$s (API %3$d)\nMemória livre: %4$d MB de %5$d MB\n\nProteção de vídeo (Widevine): %6$s\n%7$s</string>
+    <string name="about_unknown">desconhecida</string>
+    <string name="about_drm_l1">Os serviços de streaming podem tocar em HD.</string>
+    <string name="about_drm_l3">Os serviços de streaming tocam só em qualidade SD (limite do aparelho, não do app).</string>
+    <string name="about_drm_unknown">Não foi possível descobrir.</string>
+    <string name="about_open_debugging">Liberar depuração (%1$d min)</string>
+    <string name="debugging_opened">Depuração liberada para a rede por %1$d minutos</string>
+    <string name="debugging_failed">Não foi possível liberar</string>
+</resources>
